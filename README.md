@@ -12,8 +12,8 @@
 
 | Project | What it is | Live | Code |
 | --- | --- | --- | --- |
-| **Tactical Godfather** | React 19 squad builder — drag-and-drop formations, a position-fit engine and a rule-based advisor | [Live](https://bereket-codes.github.io/tactical-godfather/) | [Code](https://github.com/bereket-codes/tactical-godfather) |
-| **FlowGuard** | Paycheck allocator — 50/30/20, 60/20/20 or a custom split, revisited as a live dashboard; data stays in your browser | [Live](https://bereket-codes.github.io/FlowGuard/) | [Code](https://github.com/bereket-codes/FlowGuard) |
+| **Tactical Godfather** | For anyone who plays FC-style football games and wonders *what if* — pick 17 players, drag them into a 4-3-3, 4-2-3-1 or 4-4-2, set tempo, line and pressing, then let Sir Alex rate the setup and name the weakest link | [Live](https://bereket-codes.github.io/tactical-godfather/) | [Code](https://github.com/bereket-codes/tactical-godfather) |
+| **FlowGuard** | I built this after wasting too many paydays and regretting it — enter your income, split it 50/30/20, 60/20/20 or your own way, and give every birr a job the moment it lands, so the month ends with a plan instead of a "where did it go?"; data stays in your browser | [Live](https://bereket-codes.github.io/FlowGuard/) | [Code](https://github.com/bereket-codes/FlowGuard) |
 | **HabeshaCart** | Six-product storefront priced in ETB — live cart totals, free-delivery threshold, simulated Telebirr checkout | [Live](https://bereket-codes.github.io/habeshacart/) | [Code](https://github.com/bereket-codes/bereket-codes.github.io/tree/main/habeshacart) |
 
 ## Stack
