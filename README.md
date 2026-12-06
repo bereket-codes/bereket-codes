@@ -1,10 +1,9 @@
 # Bereket Tadesse
 
-**Junior full stack developer in Addis Ababa.** TypeScript and React on the front end, Node and Express on the server, Supabase and SQL for accounts and data underneath. Early in my career, and building things that hold up outside the demo.
+**Junior full stack developer in Addis Ababa.** 
 
 - 🧩 **Front end:** React 19, Next.js, TypeScript, Tailwind CSS, vanilla JavaScript, HTML5, CSS3, Bootstrap, Vite
 - ⚙️ **Back end:** Node.js, Express, Supabase (Postgres, auth, storage, row-level security), SQL, REST APIs
-- 🛡️ **How I build:** input checked before it is trusted, secrets kept on the server, code kept small and readable
 - 🎓 B.Sc. Computer Science, Unity University — Class of 2026
 - 📍 Addis Ababa, Ethiopia · open to freelance work, early-stage teams and full-time roles
 
