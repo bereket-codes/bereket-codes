@@ -3,7 +3,7 @@
 **Junior full stack developer in Addis Ababa.** 
 
 - 🧩 **Front end:** React 19, Next.js, TypeScript, Tailwind CSS, vanilla JavaScript, HTML5, CSS3, Bootstrap, Vite
-- ⚙️ **Back end:** Node.js, Express, Supabase (Postgres, auth, storage, row-level security), SQL, REST APIs
+- ⚙️ **Back end:** PHP, MySQL (schema design, PDO), Supabase (Postgres, auth, storage, row-level security), SQL, REST APIs
 - 🎓 B.Sc. Computer Science, Unity University — Class of 2026
 - 📍 Addis Ababa, Ethiopia · open to freelance work, early-stage teams and full-time roles
 
@@ -26,8 +26,8 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
